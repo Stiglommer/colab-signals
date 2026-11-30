@@ -1,77 +1,78 @@
 {
-  "generated_at_utc": "2026-11-30T12:31:24.549287+00:00",
+  "generated_at_utc": "2026-11-30T12:37:11.066180+00:00",
+  "run_stamp_utc": "2026-11-30_123711",
   "mode": "simulated",
   "count": 7,
   "signals": [
     {
-      "timestamp_utc": "2026-11-30T12:31:24.549287+00:00",
+      "timestamp_utc": "2026-11-30T12:37:11.066180+00:00",
       "ticker": "PNDORA.CO",
       "signal": "HOLD",
-      "strength": 0.14,
-      "Slope": -1.5865,
-      "dSlope": -0.7036,
-      "Stoch_K": 33.35,
-      "zSDRSI": 0.204
+      "strength": 0.21,
+      "Slope": -1.8016,
+      "dSlope": 0.5649,
+      "Stoch_K": 59.98,
+      "zSDRSI": -3.263
     },
     {
-      "timestamp_utc": "2026-11-30T12:31:24.549287+00:00",
+      "timestamp_utc": "2026-11-30T12:37:11.066180+00:00",
       "ticker": "ORSTED.CO",
-      "signal": "HOLD",
-      "strength": 0.44,
-      "Slope": 0.3205,
-      "dSlope": -0.1085,
-      "Stoch_K": 92.8,
-      "zSDRSI": 0.365
+      "signal": "SELL",
+      "strength": 0.97,
+      "Slope": 0.7358,
+      "dSlope": -0.6838,
+      "Stoch_K": 45.4,
+      "zSDRSI": -1.879
     },
     {
-      "timestamp_utc": "2026-11-30T12:31:24.549287+00:00",
+      "timestamp_utc": "2026-11-30T12:37:11.066180+00:00",
       "ticker": "FLS.CO",
       "signal": "HOLD",
-      "strength": 0.2,
-      "Slope": 0.2417,
-      "dSlope": -1.3386,
-      "Stoch_K": 30.85,
-      "zSDRSI": 0.594
+      "strength": 0.44,
+      "Slope": 0.3872,
+      "dSlope": 0.267,
+      "Stoch_K": 42.08,
+      "zSDRSI": 0.985
     },
     {
-      "timestamp_utc": "2026-11-30T12:31:24.549287+00:00",
+      "timestamp_utc": "2026-11-30T12:37:11.066180+00:00",
       "ticker": "ZEAL.CO",
       "signal": "HOLD",
-      "strength": 0.41,
-      "Slope": 1.1588,
-      "dSlope": 2.0395,
-      "Stoch_K": 54.17,
-      "zSDRSI": 0.656
+      "strength": 0.45,
+      "Slope": -2.4718,
+      "dSlope": -1.0106,
+      "Stoch_K": 46.52,
+      "zSDRSI": 0.53
     },
     {
-      "timestamp_utc": "2026-11-30T12:31:24.549287+00:00",
+      "timestamp_utc": "2026-11-30T12:37:11.066180+00:00",
       "ticker": "GUBRA.CO",
-      "signal": "SELL",
-      "strength": 0.89,
-      "Slope": -1.0829,
-      "dSlope": -0.2794,
-      "Stoch_K": 31.25,
-      "zSDRSI": -1.566
+      "signal": "HOLD",
+      "strength": 0.19,
+      "Slope": 0.3181,
+      "dSlope": 0.9366,
+      "Stoch_K": 14.64,
+      "zSDRSI": -2.369
     },
     {
-      "timestamp_utc": "2026-11-30T12:31:24.549287+00:00",
+      "timestamp_utc": "2026-11-30T12:37:11.066180+00:00",
       "ticker": "NVDA",
       "signal": "HOLD",
-      "strength": 0.13,
-      "Slope": -1.0984,
-      "dSlope": -0.641,
-      "Stoch_K": 31.29,
-      "zSDRSI": 0.99
+      "strength": 0.39,
+      "Slope": -0.5072,
+      "dSlope": -0.0065,
+      "Stoch_K": 15.49,
+      "zSDRSI": 3.025
     },
     {
-      "timestamp_utc": "2026-11-30T12:31:24.549287+00:00",
+      "timestamp_utc": "2026-11-30T12:37:11.066180+00:00",
       "ticker": "ASML",
-      "signal": "HOLD",
-      "strength": 0.45,
-      "Slope": -1.4506,
-      "dSlope": -0.1546,
-      "Stoch_K": 14.22,
-      "zSDRSI": -3.043
+      "signal": "BUY",
+      "strength": 1.0,
+      "Slope": -3.0509,
+      "dSlope": 1.5035,
+      "Stoch_K": 28.7,
+      "zSDRSI": 2.396
     }
   ]
 }
