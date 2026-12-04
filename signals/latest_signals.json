@@ -1,6 +1,6 @@
 {
-  "generated_at_dk": "2026-12-04T13:03:46.339967+01:00",
-  "run_stamp_dk": "2026-12-04_130346",
+  "generated_at_dk": "2026-12-04T13:09:11.255661+01:00",
+  "run_stamp_dk": "2026-12-04_130911",
   "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog",
   "mode": "production",
   "required_cols": [
@@ -17,7 +17,7 @@
   "count": 30,
   "signals": [
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "ALK-B.CO",
       "RSI": 48.29269037014101,
       "dPPOdM7": 3.0,
@@ -30,9 +30,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "AMBU-B.CO",
-      "RSI": 68.80422187139527,
+      "RSI": 68.62355958996527,
       "dPPOdM7": 11.9,
       "SU_Max1-4dSlopeD": 42,
       "dSlopedM7": 4.5,
@@ -43,9 +43,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "BAVA.CO",
-      "RSI": 77.5784972753125,
+      "RSI": 77.9279715828876,
       "dPPOdM7": 5.7,
       "SU_Max1-4dSlopeD": 13,
       "dSlopedM7": NaN,
@@ -56,7 +56,7 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "BO.CO",
       "RSI": 72.04300965004796,
       "dPPOdM7": 3.5,
@@ -69,7 +69,7 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "CHEMM.CO",
       "RSI": 58.86075949367089,
       "dPPOdM7": 16.2,
@@ -82,9 +82,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "COLO-B.CO",
-      "RSI": 49.86383104357946,
+      "RSI": 49.7831249072816,
       "dPPOdM7": -1.8,
       "SU_Max1-4dSlopeD": 5,
       "dSlopedM7": NaN,
@@ -95,9 +95,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "DANSKE.CO",
-      "RSI": 50.26550335990978,
+      "RSI": 50.08818892721682,
       "dPPOdM7": 0.9,
       "SU_Max1-4dSlopeD": 41,
       "dSlopedM7": NaN,
@@ -108,9 +108,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "DEMANT.CO",
-      "RSI": 51.81519049302477,
+      "RSI": 51.655628469857334,
       "dPPOdM7": 9.9,
       "SU_Max1-4dSlopeD": 143,
       "dSlopedM7": 7.3,
@@ -121,9 +121,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "DFDS.CO",
-      "RSI": 62.721878799178555,
+      "RSI": 63.66364866481026,
       "dPPOdM7": 2.6,
       "SU_Max1-4dSlopeD": 10,
       "dSlopedM7": NaN,
@@ -134,12 +134,12 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "DNORD.CO",
-      "RSI": 53.81819291548295,
-      "dPPOdM7": 7.7,
+      "RSI": 54.014621710031705,
+      "dPPOdM7": 9.6,
       "SU_Max1-4dSlopeD": 68,
-      "dSlopedM7": 0.4,
+      "dSlopedM7": 0.6,
       "MFI \u0394 Max (1-6d)": 19.2,
       "HoverLL": 7.0,
       "LunderHH": -11.0,
@@ -147,9 +147,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "DSV.CO",
-      "RSI": 49.10569105691057,
+      "RSI": 48.78836833602585,
       "dPPOdM7": 1.4,
       "SU_Max1-4dSlopeD": 71,
       "dSlopedM7": NaN,
@@ -160,22 +160,22 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "FLS.CO",
-      "RSI": 39.287771410942504,
-      "dPPOdM7": 3.7,
-      "SU_Max1-4dSlopeD": 128,
+      "RSI": 39.01882793034821,
+      "dPPOdM7": 3.6,
+      "SU_Max1-4dSlopeD": 120,
       "dSlopedM7": NaN,
-      "MFI \u0394 Max (1-6d)": 9.2,
+      "MFI \u0394 Max (1-6d)": 9.1,
       "HoverLL": 6.0,
       "LunderHH": -23.0,
       "GU%": NaN,
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "GMAB.CO",
-      "RSI": 85.10131108462456,
+      "RSI": 85.4066985645933,
       "dPPOdM7": 13.0,
       "SU_Max1-4dSlopeD": 4,
       "dSlopedM7": NaN,
@@ -186,12 +186,12 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "GN.CO",
-      "RSI": 64.49998753866194,
+      "RSI": 64.61793489418974,
       "dPPOdM7": 15.6,
-      "SU_Max1-4dSlopeD": 66,
-      "dSlopedM7": 0.4,
+      "SU_Max1-4dSlopeD": 68,
+      "dSlopedM7": 0.8,
       "MFI \u0394 Max (1-6d)": 38.9,
       "HoverLL": 24.0,
       "LunderHH": -2.0,
@@ -199,9 +199,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "GUBRA.CO",
-      "RSI": 52.325584047923755,
+      "RSI": 53.20946220240527,
       "dPPOdM7": 9.5,
       "SU_Max1-4dSlopeD": 10,
       "dSlopedM7": NaN,
@@ -212,7 +212,7 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "ISS.CO",
       "RSI": 48.837196923637414,
       "dPPOdM7": 0.9,
@@ -225,7 +225,7 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "JYSK.CO",
       "RSI": 33.783783783783775,
       "dPPOdM7": 0.0,
@@ -238,7 +238,7 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "MAERSK-B.CO",
       "RSI": 59.90990990990991,
       "dPPOdM7": 38.6,
@@ -251,9 +251,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "NETC.CO",
-      "RSI": 73.05194081373925,
+      "RSI": 73.13915665833606,
       "dPPOdM7": 14.0,
       "SU_Max1-4dSlopeD": 1,
       "dSlopedM7": NaN,
@@ -264,12 +264,12 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "NKT.CO",
-      "RSI": 41.226575809199325,
+      "RSI": 41.156462585034014,
       "dPPOdM7": 9.7,
-      "SU_Max1-4dSlopeD": 262,
-      "dSlopedM7": 3.4,
+      "SU_Max1-4dSlopeD": 261,
+      "dSlopedM7": 3.3,
       "MFI \u0394 Max (1-6d)": 12.1,
       "HoverLL": 13.0,
       "LunderHH": -11.0,
@@ -277,9 +277,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "NOVO-B.CO",
-      "RSI": 51.061665858213324,
+      "RSI": 51.165140581818946,
       "dPPOdM7": 8.2,
       "SU_Max1-4dSlopeD": 14,
       "dSlopedM7": NaN,
@@ -290,7 +290,7 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "NSIS-B.CO",
       "RSI": 56.902349291030646,
       "dPPOdM7": 2.2,
@@ -303,7 +303,7 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "NTG.CO",
       "RSI": 67.46987951807229,
       "dPPOdM7": 20.1,
@@ -316,12 +316,12 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "ORSTED.CO",
-      "RSI": 57.59999283854458,
-      "dPPOdM7": 16.3,
-      "SU_Max1-4dSlopeD": 227,
-      "dSlopedM7": 1.0,
+      "RSI": 57.42970131997696,
+      "dPPOdM7": 14.3,
+      "SU_Max1-4dSlopeD": 224,
+      "dSlopedM7": 0.8,
       "MFI \u0394 Max (1-6d)": 20.4,
       "HoverLL": 16.0,
       "LunderHH": -3.0,
@@ -329,11 +329,11 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "PNDORA.CO",
-      "RSI": 46.41203098663585,
+      "RSI": 46.78160681657223,
       "dPPOdM7": -3.4,
-      "SU_Max1-4dSlopeD": 9,
+      "SU_Max1-4dSlopeD": 10,
       "dSlopedM7": NaN,
       "MFI \u0394 Max (1-6d)": 8.6,
       "HoverLL": 18.0,
@@ -342,9 +342,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "RBREW.CO",
-      "RSI": 74.06142882586556,
+      "RSI": 73.83820546248546,
       "dPPOdM7": 0.6,
       "SU_Max1-4dSlopeD": 4,
       "dSlopedM7": 0.5,
@@ -355,9 +355,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "TRMD-A.CO",
-      "RSI": 54.2763130651618,
+      "RSI": 54.455440059907104,
       "dPPOdM7": 25.8,
       "SU_Max1-4dSlopeD": 37,
       "dSlopedM7": NaN,
@@ -368,12 +368,12 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "TRYG.CO",
-      "RSI": 64.2335416843015,
+      "RSI": 64.49273439348605,
       "dPPOdM7": -0.0,
-      "SU_Max1-4dSlopeD": 7,
-      "dSlopedM7": 0.2,
+      "SU_Max1-4dSlopeD": 8,
+      "dSlopedM7": 0.3,
       "MFI \u0394 Max (1-6d)": 16.0,
       "HoverLL": 10.0,
       "LunderHH": -1.0,
@@ -381,12 +381,12 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "VWS.CO",
-      "RSI": 44.0700785622025,
+      "RSI": 43.80500318915963,
       "dPPOdM7": 25.0,
-      "SU_Max1-4dSlopeD": 29292,
-      "dSlopedM7": 9.1,
+      "SU_Max1-4dSlopeD": 29170,
+      "dSlopedM7": 8.9,
       "MFI \u0394 Max (1-6d)": 22.7,
       "HoverLL": 14.0,
       "LunderHH": -14.0,
@@ -394,9 +394,9 @@
       "source_script": "rev4_SK261121_31OMXC_GithubRd_dSlopeMm_SU12345_ProdLog"
     },
     {
-      "timestamp_dk": "2026-12-04T13:03:46.339967+01:00",
+      "timestamp_dk": "2026-12-04T13:09:11.255661+01:00",
       "Ticker": "ZEAL.CO",
-      "RSI": 48.67871424663505,
+      "RSI": 48.74651603394762,
       "dPPOdM7": 11.3,
       "SU_Max1-4dSlopeD": 53,
       "dSlopedM7": NaN,
