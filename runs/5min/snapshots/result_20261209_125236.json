@@ -1,0 +1,25 @@
+{
+  "status": "ok",
+  "started_at": "2026-12-09T12:52:36.668220+01:00",
+  "ended_at": "2026-12-09T12:52:36.668237+01:00",
+  "duration_sec": 0.0,
+  "errors": [],
+  "results": {
+    "celle_1": {
+      "værdi": 10,
+      "status": "ok"
+    },
+    "celle_2": {
+      "værdi": 20
+    },
+    "celle_3": {
+      "værdi": 30
+    },
+    "celle_4": {
+      "værdi": 40
+    },
+    "celle_5": {
+      "værdi": 50
+    }
+  }
+}
